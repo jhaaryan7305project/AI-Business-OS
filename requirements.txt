@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+python-dotenv
+reportlab
+groq
+pypdf
+python-multipart
